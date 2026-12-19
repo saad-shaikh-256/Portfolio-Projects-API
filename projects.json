@@ -44,20 +44,6 @@
     "projectDescription": "A welcoming sign-in and onboarding UI kit designed to make the first interaction with a product feel effortless. It brings together friendly visual styling, clear form layouts, and a consistent authentication flow."
   },
   {
-    "projectTitle": "Chips Landing Page",
-    "projectDivider": [
-      "Design"
-    ],
-    "projectCategory": [
-      "Figma"
-    ],
-    "projectImage": "https://raw.githubusercontent.com/saad-shaikh-256/Portfolio-Projects-API/testing/Images/optimized/chipsLandingPage.webp",
-    "projectPreview": "https://www.figma.com/proto/fKjeGBmut1WU2CNnbjA06T/Chips-Landing-Page-%E2%9C%A8?node-id=6020-581&t=E03TpsPz6ZNWDP1C-8&scaling=min-zoom&content-scaling=fixed&page-id=6008%3A72&starting-point-node-id=6020%3A581&hide-ui=1",
-    "projectSource": "https://www.figma.com/community/file/1370750451611842711/chips-landing-page",
-    "projectIcon": "hgi hgi-stroke hgi-figma",
-    "projectDescription": "A landing page concept for a chips brand, built around presenting the product with strong visuals and clear messaging. The layout explores how bold imagery and focused sections can create an engaging product-first experience."
-  },
-  {
     "projectTitle": "Clean Login Page",
     "projectDivider": [
       "Design"
@@ -70,6 +56,20 @@
     "projectSource": "https://www.figma.com/community/file/1304705151624261298/clean-login-design",
     "projectIcon": "hgi hgi-stroke hgi-figma",
     "projectDescription": "A clean login page concept that keeps attention on the essential task of signing in. Minimal visual elements and a straightforward form layout help create a calm, easy-to-follow experience."
+  },
+  {
+    "projectTitle": "Chips Landing Page",
+    "projectDivider": [
+      "Design"
+    ],
+    "projectCategory": [
+      "Figma"
+    ],
+    "projectImage": "https://raw.githubusercontent.com/saad-shaikh-256/Portfolio-Projects-API/testing/Images/optimized/chipsLandingPage.webp",
+    "projectPreview": "https://www.figma.com/proto/fKjeGBmut1WU2CNnbjA06T/Chips-Landing-Page-%E2%9C%A8?node-id=6020-581&t=E03TpsPz6ZNWDP1C-8&scaling=min-zoom&content-scaling=fixed&page-id=6008%3A72&starting-point-node-id=6020%3A581&hide-ui=1",
+    "projectSource": "https://www.figma.com/community/file/1370750451611842711/chips-landing-page",
+    "projectIcon": "hgi hgi-stroke hgi-figma",
+    "projectDescription": "A landing page concept for a chips brand, built around presenting the product with strong visuals and clear messaging. The layout explores how bold imagery and focused sections can create an engaging product-first experience."
   },
   {
     "projectTitle": "Minimal Login Page",
